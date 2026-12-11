@@ -1,0 +1,3 @@
+repository "Prototype_2/Prototype_2@18968324682923@cloud"
+  path "/"
+    smartbranch "/main"
